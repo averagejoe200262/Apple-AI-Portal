@@ -1,0 +1,100 @@
+.ant-breadcrumb {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: #000000d9;
+  font-variant: tabular-nums;
+  line-height: 1.5715;
+  list-style: none;
+  font-feature-settings: tnum;
+  color: #00000073;
+  font-size: 14px;
+}
+.ant-breadcrumb .anticon {
+  font-size: 14px;
+}
+.ant-breadcrumb a {
+  color: #00000073;
+  transition: color 0.3s;
+}
+.ant-breadcrumb a:hover {
+  color: #fff4d4;
+}
+.ant-breadcrumb > span:last-child {
+  color: #000000d9;
+}
+.ant-breadcrumb > span:last-child a {
+  color: #000000d9;
+}
+.ant-breadcrumb > span:last-child .ant-breadcrumb-separator {
+  display: none;
+}
+.ant-breadcrumb-separator {
+  margin: 0 8px;
+  color: #00000073;
+}
+.ant-breadcrumb-link > .anticon + span,
+.ant-breadcrumb-link > .anticon + a {
+  margin-left: 4px;
+}
+.ant-breadcrumb-overlay-link > .anticon {
+  margin-left: 4px;
+}
+.ant-breadcrumb-rtl {
+  direction: rtl;
+}
+.ant-breadcrumb-rtl:before {
+  display: table;
+  content: "";
+}
+.ant-breadcrumb-rtl:after {
+  display: table;
+  clear: both;
+  content: "";
+}
+.ant-breadcrumb-rtl > span {
+  float: right;
+}
+.ant-breadcrumb-rtl .ant-breadcrumb-link > .anticon + span,
+.ant-breadcrumb-rtl .ant-breadcrumb-link > .anticon + a {
+  margin-right: 4px;
+  margin-left: 0;
+}
+.ant-breadcrumb-rtl .ant-breadcrumb-overlay-link > .anticon {
+  margin-right: 4px;
+  margin-left: 0;
+}
+.landing-ste-layout-breadcrumb {
+  display: flex;
+  padding: 0 40px;
+  align-items: center;
+}
+.landing-ste-layout-breadcrumb .ant-breadcrumb-link .anticon {
+  margin-right: 4px;
+  margin-bottom: 2px;
+}
+.landing-ste-layout-breadcrumb--light .ant-breadcrumb-link {
+  color: #999;
+}
+.landing-ste-layout-breadcrumb--light .ant-breadcrumb-link a {
+  color: #000000a6;
+}
+.landing-ste-layout-breadcrumb--light .ant-breadcrumb-link a:hover {
+  color: #ffe7aa;
+}
+.landing-ste-layout-breadcrumb--light .ant-breadcrumb-separator {
+  color: #999;
+}
+.landing-ste-layout-breadcrumb--dark .ant-breadcrumb-link {
+  color: #fff9;
+}
+.landing-ste-layout-breadcrumb--dark .ant-breadcrumb-link a {
+  color: #fffc;
+}
+.landing-ste-layout-breadcrumb--dark .ant-breadcrumb-link a:hover {
+  color: #fff;
+}
+.landing-ste-layout-breadcrumb--dark .ant-breadcrumb-separator,
+.landing-ste-layout-breadcrumb--dark .anticon {
+  color: #fffc;
+}

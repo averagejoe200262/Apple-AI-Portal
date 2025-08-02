@@ -1,0 +1,9 @@
+@media (min-width: 768px) {
+  .button-trade {
+    transition: background-color 0.5s;
+    transition: all 0.5s;
+  }
+  .button-trade:hover {
+    transform: translateY(-10px) !important;
+  }
+}

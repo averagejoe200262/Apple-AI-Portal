@@ -1,0 +1,6 @@
+.item-social {
+  transition: scale 0.5s;
+}
+.item-social:hover {
+  scale: 1.1;
+}
